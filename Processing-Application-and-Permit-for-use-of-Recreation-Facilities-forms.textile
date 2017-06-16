@@ -1,5 +1,3 @@
-# AAPs
-
 1. Download Application and Permit for use of Recreation. The stack of new permits be titled yyyyddmm - District # from Xerox machine. 
 
 2. Open the AAP file you are pulling information from, from the Backlog
