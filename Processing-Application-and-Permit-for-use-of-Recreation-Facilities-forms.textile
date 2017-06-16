@@ -1,7 +1,7 @@
-1.	Download Application and Permit for use of Recreation. The stack of new permits be titled yyyyddmm - District # from Xerox machine. 
+1. Download Application and Permit for use of Recreation. The stack of new permits be titled yyyyddmm - District # from Xerox machine. 
 
-2.	Open the AAP file you are pulling information from, from the Backlog
-•	Since we are working with APP we will select Manage Permits on the PPRstat bar. Once you select Manage Permits you will be prompted with the question of whether the permit is for outside. Click No. 
+2. Open the AAP file you are pulling information from, from the Backlog
+* Since we are working with APP we will select Manage Permits on the PPRstat bar. Once you select Manage Permits you will be prompted with the question of whether the permit is for outside. Click No. 
 
 You will then be promoted to the 
 
@@ -18,4 +18,7 @@ For AAP forms the minimum requirement for entry requires
 * 	Initials from applicant on the Rules and Regulations page 
 If any parts above are missing from the application it will be marked at “rejected” at the top of the page. Refer to the Paperwork Intake Process Work Instruction document for how to properly file rejected paperwork. 
 
-3.Enter the information as it is on the application. 
+3. Enter the information as it is on the application. 
+
+Things to remember
+* If you are submitting information for a pool, make sure that there is a "Pool Permit Addendum":https://github.com/andrewviren/PPRforms/blob/master/Forms/Pool_Permit_Application_Addendum.pdf attached.
