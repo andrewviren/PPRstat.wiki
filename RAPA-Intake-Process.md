@@ -44,14 +44,11 @@ Note: Not all 4 items are required for each RAPA. All that is necessary is an ap
    * sign your intials on the bottom and scan it in. Save to your computer 
 
 
-3. Once all the information has been verified, it is time to print out 3 copies to hand off to:
-   * District Manager
-   * Operations Manager
-   * Mail Room (sent to applicant)
-        * this process requires you to print out three copies sorted by distruc, two sorted by program district and one sorted by operations district. 
-        * PPR Stat will prompt you "Sort by program district?" Print 2 copies after answering YES and one copy after answering NO (this means it will sort by Operations Disctrict)
-    * Take one DM sorted pile and set aside to be mailed
-    * For the other pile, sort each permit by Program District so that you can give it to the respective DM. Do the same with Operations districts
+3. Once all the information has been verified, it is time to print out 3 copies to hand off to District Managers, Operations Managers,  Mail Room (sent to applicant) **Note**: this process requires you to print out three copies sorted by district. Two copies should be sorted by program district and one sorted by operations district. 
+
+    1. PPR Stat will prompt you "Sort by program district?" Print 2 copies after answering YES and one copy after answering NO (this means it will sort by Operations Disctrict)
+    2. Take one DM sorted pile and set aside to be mailed
+    3. For the other pile, sort each permit by Program District so that you can give it to the respective DM. Do the same with Operations districts pile
 
 4. Paperwork Handoff
    1. Take District Manager copies and put it in the correct mailbox (next to Anne Marie's Desk)
@@ -62,11 +59,11 @@ Note: Not all 4 items are required for each RAPA. All that is necessary is an ap
    6. Take the Check Log and the checks and give them to Felicia (western corner of building) or put it in her mailbox
    7. Take the pile that is to be mailed out to the applicant and note the number of sheets of paper -- this is necessary infromation for the mail room. Go to Suburban Station to the mail room and hand off those permits, use their iPad to submit the job
 
-5. Digital cleanup
+5. Digital Cleanup
    1. Name the RAPA PDF the day's date as well as the range of permits in PPRStat 
       * e.g. 20190520 (17127 - 17567)
-    2. Save the correctly named RAPA pdf to P:\PERFORMANCE MGMT\Backlog\RAPA\Completed
-    3. Name the IDs PDF the day's date and save it to P:\PERFORMANCE MGMT\Backlog\IDS
-    4. Name the Clearances PDF the day's date and save it to P:\PERFORMANCE MGMT\Backlog\Clearances\Complete
-    5. Name the Insurances PDF the day's date and save it to P:\PERFORMANCE MGMT\Backlog\COI
-    6. Name the CheckLog PDF the day's daye and save it to P:\PERFORMANCE MGMT\Backlog\CheckLogs
+    1. Save the correctly named RAPA pdf to P:\PERFORMANCE MGMT\Backlog\RAPA\Completed
+    2. Name the IDs PDF the day's date and save it to P:\PERFORMANCE MGMT\Backlog\IDS
+    3. Name the Clearances PDF the day's date and save it to P:\PERFORMANCE MGMT\Backlog\Clearances\Complete
+    4. Name the Insurances PDF the day's date and save it to P:\PERFORMANCE MGMT\Backlog\COI
+    5. Name the CheckLog PDF the day's daye and save it to P:\PERFORMANCE MGMT\Backlog\CheckLogs
