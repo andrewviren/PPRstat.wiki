@@ -9,7 +9,7 @@
       * Clearances
       * Insurance (COI)
     * Write the name of the associated facility on the top of each clearance 
-    * Set aside checks. Write their amount and check number on the associated RAPA and attach post-it with the permit's identifying info, Rec center, last name, Index to the check 
+    * Set aside checks. Write their amount and check number on the associated RAPA and attach post-it  to the check with the permit's identifying info: Recreation center, last name, and index.
 2. Keep an eye out for EXCEPTIONS:
    * 150+ people for a single-day event - this needs Orlando Rendon's approval. label it at the bottom and put in his mailbox 
    * Missing critical information - email applicant and rec leader to request necessary info and set aside until it is received.
@@ -41,22 +41,23 @@ Note: Not all 4 items are required for each RAPA. All that is necessary is an ap
 
 2. Once the RAPA data is correctly verified, you must verify the Check information
    * go back to the PPRstat menu and choose "Print Check Log" Print ONLY the first page (otherwise it will print every single check log) and verify that the data on the check log is correct
-   * sign your intials on the bottom and scan it in. Save to your computer 
+   * sign your initials on the bottom and scan it in. Save to your computer 
 
 
 3. Once all the information has been verified, it is time to print out 3 copies to hand off to District Managers, Operations Managers,  Mail Room (sent to applicant) **Note**: this process requires you to print out three copies sorted by district. Two copies should be sorted by program district and one sorted by operations district. 
 
-    1. PPR Stat will prompt you "Sort by program district?" Print 2 copies after answering YES and one copy after answering NO (this means it will sort by Operations Disctrict)
-    2. Take one DM sorted pile and set aside to be mailed
+    1. PPR Stat will prompt you "Sort by program district?" Print two copies after answering YES and one copy after answering NO (this means it will sort by Operations Disctrict)
+    2. Take one program district sorted pile and set aside to be mailed
     3. For the other pile, sort each permit by Program District so that you can give it to the respective DM. Do the same with Operations districts pile
 
 4. Paperwork Handoff
-   1. Take District Manager copies and put it in the correct mailbox (next to Anne Marie's Desk)
-   2. Take Operations Manager copies and put them in the respective mailbox (near the front Desk)
-   3. Take IDS and shred in the storage room
-   4. Take Clearances and put them in Anne Marie's box
-   5. Take RAPA and COI and put in recycling
-   6. Take the Check Log and the checks and give them to Felicia (western corner of building) or put it in her mailbox
+
+   1. Take IDS and shred in the storage room
+   2. Take Clearances and put them in Anne Marie's box
+   3. Take RAPA and COI and put in recycling
+   4. Take the Check Log and the checks and give them to Felicia (western corner of building) or put it in her mailbox
+   5. Take District Manager copies and put it in the correct mailbox (next to Anne Marie's Desk)
+   6. Take Operations Manager copies and put them in the respective mailbox (near the front Desk)
    7. Take the pile that is to be mailed out to the applicant and note the number of sheets of paper -- this is necessary infromation for the mail room. Go to Suburban Station to the mail room and hand off those permits, use their iPad to submit the job
 
 5. Digital Cleanup
