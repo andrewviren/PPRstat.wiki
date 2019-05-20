@@ -34,8 +34,8 @@ Note: Not all 4 items are required for each RAPA. All that is necessary is an ap
 ## Step 3: Output, Save, and Send
 
 1. Once you're done, you must Verify that each permit was entered correctly into PPR stat
-   *  go to PPR Stat and enter in the range of your permits. After clicking manage, go back to the menu and choose "Print Permits" hit "No" when it prompts you to Sort permits by Location
-   *  Put the RAPA pdf side by side and compare them to each other 
+   *  go to PPR Stat and enter in the range of your permits. After clicking manage, go back to the menu and choose "Print Permits." Hit "No" when it prompts you to 'Sort permits by Location'
+   *  Put the RAPA pdf side by side with the permit print preview and compare them to each other 
    *  write down any permits that have issues, go back and fix any problems or missing information
    *  if a permit doesn't show up in the print preview, this typically means it is missing critical information such as a date, amenity, or staff approver
 
