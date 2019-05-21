@@ -60,7 +60,7 @@
    1. Take IDs and shred in the storage room.
    2. Take Clearances and put them in Anne Marie's box.
    3. Take RAPA and COI and put in recycling.
-   4. Take the Check Log and the checks and give them to Felicia (western corner of building) or put it in her mailbox.
+   4. Take the Check Log and the checks and give them to Felicia (north-western corner of building) or put it in her mailbox.
    5. Take District Manager copies and put it in the correct mailbox (next to Anne Marie's Desk.)
    6. Take Operations Manager copies and put them in the respective mailbox (near the front Desk.)
    7. Take the pile that is to be mailed out to the applicant and remember the number of sheets of paper from before -- this is necessary information for the mail room. Go to Suburban Station to the mail room and hand off those permits, use their iPad to submit the job.
