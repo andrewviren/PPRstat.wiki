@@ -69,7 +69,7 @@
    1. Name the RAPA PDF the day's date as well as the range of permits in PPRStat.
       * e.g. 20190520 (17127 - 17567)
       * Save the correctly named RAPA pdf to <br/> P:\PERFORMANCE MGMT\Backlog\RAPA\Completed.
-    1. Name the IDs PDF the day's date and save it to P:\PERFORMANCE MGMT\Backlog\IDS.
-    2. Name the Clearances PDF the day's date and save it to P:\PERFORMANCE MGMT\Backlog\Clearances\Complete.
-    3. Name the Insurances PDF the day's date and save it to P:\PERFORMANCE MGMT\Backlog\COI.
-    4. Name the CheckLog PDF the day's date and save it to P:\PERFORMANCE MGMT\Backlog\CheckLogs.
+    1. Name the IDs PDF the day's date and save it to  <br/>P:\PERFORMANCE MGMT\Backlog\IDS.
+    2. Name the Clearances PDF the day's date and save it to <br/>P:\PERFORMANCE MGMT\Backlog\Clearances\Complete.
+    3. Name the Insurances PDF the day's date and save it to <br/>P:\PERFORMANCE MGMT\Backlog\COI.
+    4. Name the CheckLog PDF the day's date and save it to <br/>P:\PERFORMANCE MGMT\Backlog\CheckLogs.
