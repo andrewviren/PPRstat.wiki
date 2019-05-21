@@ -8,15 +8,15 @@
       * Photo ID
       * Clearances
       * Insurance (COI)
-    * Generally, miscellaneous papers will go be put 
+    * Generally, miscellaneous papers that are not related to schedules or clearances should be put in the COI pile or recycled
     * Write the name of the associated facility on the top of each clearance.
     * Set aside checks. Write their amount and check number on the associated RAPA and attach post-it  to the check with the permit's identifying information: Recreation center, last name, and index.
 2. Keep an eye out for EXCEPTIONS:
-   * 150+ people for a single-day event - this needs Orlando Rendon's approval. Label it "Orlando's Approval Needed" at the bottom and put in his mailbox.
+   * 150+ people for a single-day event - this needs Orlando Rendon's approval. Label it "Orlando's Approval Needed" at the bottom and put in his mailbox. **NOTE** This does not apply to events at Venice Island theater. 
    * Missing critical information - email applicant and rec leader to request necessary info and set aside until it is received.
       - Photo ID, Dates, Names, Approval, Amenities
       - Sometimes you can hunt down this information for yourself. There is an ID database with a number of saved IDs that can save you time instead of emailing the applicant. If the rec center isn't listed, you can cross reference the RLs spreadsheet in the RESOURCES folder
-   * Check not addressed to "Phila Parks and Rec" - they must submit a new check
+   * Check not addressed to "Philadelphia Parks and Recreation" or some similar variation - they must submit a new check. It CANNOT be accepted if it is made out to "City of Philadelphia"
    * If you are unable to contact applicant, return the form to the appropriate District Manager's box.
 3. Sort each pile back in chronological order.
 4. Scan each pile at the Xerox and save the file to your computer, as the scanner erases the cloud version at end of day.
@@ -29,7 +29,10 @@
 2. Open up PPR Stat and log in. Select the appropriate permit and range such that only the permits you are entering will appear. Make sure to write down the number for your first-entered permit for the week, as you need it at the end.
 3. Open up the RAPA PDF you saved (in Adobe Acrobat) and put it side by side with PPRStat on your monitor.
 4. Enter the permit information into PPR Stat to the best of your ability. If you're having questions don't hesitate to check the RESOURCES folder for any information you are seeking.
-   1. Make sure to capitalize all addresses and proper nouns in organization titles. 
+   1. Make sure to capitalize all addresses and proper nouns in organization titles.
+   2. If there is no organization associated with the RAPA you need to enter a "-" in the field, as it is required information
+   3. If there are multiple permits for the same location and event, but just for different dates, take advantage of the "scheduled dates" feature in PPRStat. You can add multiple schedules to one permit. 
+   4. 
 5. Put the PPRStat index in the top-right of the RAPA PDF for each RAPA.
 6. When you reach RAPAs with checks, make sure to input the check's information and amount and press YES when PPRStat asks you to append a new line.
    
@@ -69,4 +72,4 @@
     1. Name the IDs PDF the day's date and save it to P:\PERFORMANCE MGMT\Backlog\IDS.
     2. Name the Clearances PDF the day's date and save it to P:\PERFORMANCE MGMT\Backlog\Clearances\Complete.
     3. Name the Insurances PDF the day's date and save it to P:\PERFORMANCE MGMT\Backlog\COI.
-    4. Name the CheckLog PDF the day's daye and save it to P:\PERFORMANCE MGMT\Backlog\CheckLogs.
+    4. Name the CheckLog PDF the day's date and save it to P:\PERFORMANCE MGMT\Backlog\CheckLogs.
