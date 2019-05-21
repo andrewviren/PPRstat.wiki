@@ -8,8 +8,9 @@
       * Photo ID
       * Clearances
       * Insurance (COI)
+    * Generally, miscellaneous papers will go be put 
     * Write the name of the associated facility on the top of each clearance.
-    * Set aside checks. Write their amount and check number on the associated RAPA and attach post-it  to the check with the permit's identifying info: Recreation center, last name, and index.
+    * Set aside checks. Write their amount and check number on the associated RAPA and attach post-it  to the check with the permit's identifying information: Recreation center, last name, and index.
 2. Keep an eye out for EXCEPTIONS:
    * 150+ people for a single-day event - this needs Orlando Rendon's approval. Label it "Orlando's Approval Needed" at the bottom and put in his mailbox.
    * Missing critical information - email applicant and rec leader to request necessary info and set aside until it is received.
@@ -41,12 +42,12 @@
    *  If a permit doesn't show up in the print preview, this typically means it is missing critical information such as a date, amenity, or staff approver.
 
 2. Once the RAPA data is correctly verified, you must verify the Check information
-   * Go back to the PPRstat menu and choose "Print Check Log" Print ONLY the first page (otherwise it will print every single check log) and verify that the data on the check log is correct.
+   * Go back to the PPRStat menu and choose "Print Check Log" Print ONLY the first page (otherwise it will print every single check log) and verify that the data on the check log is correct.
    * Sign your initials on the bottom and scan it in. Save to your computer.
 
-3. Once all the information has been verified, it is time to print out 3 copies to hand off to District Managers, Operations Managers, and to the Mail Room (to be sent to the applicant.) **Note:** this process requires you to print out three copies sorted by district. Two copies should be sorted by program district and one sorted by operations district. 
+3. Once all the information has been verified, it is time to print out 3 copies to hand off to District Managers, Operations Managers, and to the Mail Room (to be sent to the applicant.) </ br> **Note:** this process requires you to print out three copies sorted by district. Two copies should be sorted by program district and one sorted by operations district. 
 
-    1. PPR Stat will prompt you "Sort by location?" choose "YES." It will then prompt you "Sort by program district?." Print two copies after answering YES (sorted by Program District) and one copy after answering NO (sorted by Operations Disctrict.)
+    1. PPR Stat will prompt you "Sort by location?" choose "YES." It will then prompt you "Sort by program district?." Print two copies after answering YES (sorted by Program District) and one copy after answering NO (sorted by Operations District.)
        * **NOTE** When printing multiple copies, make sure to check "collate" 
     2. Take one program district sorted pile and set aside to be mailed.
     3. For the other pile, sort each permit by Program District so that you can give it to the respective DM. Do the same with Operations districts pile.
@@ -59,7 +60,7 @@
    4. Take the Check Log and the checks and give them to Felicia (western corner of building) or put it in her mailbox.
    5. Take District Manager copies and put it in the correct mailbox (next to Anne Marie's Desk.)
    6. Take Operations Manager copies and put them in the respective mailbox (near the front Desk.)
-   7. Take the pile that is to be mailed out to the applicant and note the number of sheets of paper -- this is necessary infromation for the mail room. Go to Suburban Station to the mail room and hand off those permits, use their iPad to submit the job.
+   7. Take the pile that is to be mailed out to the applicant and note the number of sheets of paper -- this is necessary information for the mail room. Go to Suburban Station to the mail room and hand off those permits, use their iPad to submit the job.
 
 5. Digital Cleanup
    1. Name the RAPA PDF the day's date as well as the range of permits in PPRStat.
