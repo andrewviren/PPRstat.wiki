@@ -48,7 +48,7 @@
    * Go back to the PPRStat menu and choose "Print Check Log" Print ONLY the first page (otherwise it will print every single check log) and verify that the data on the check log is correct.
    * Sign your initials on the bottom and scan it in. Save to your computer.
 
-3. Once all the information has been verified, it is time to print out 3 copies to hand off to District Managers, Operations Managers, and to the Mail Room (to be sent to the applicant.) </ br> **Note:** this process requires you to print out three copies sorted by district. Two copies should be sorted by program district and one sorted by operations district. 
+3. Once all the information has been verified, it is time to print out 3 copies to hand off to District Managers, Operations Managers, and to the Mail Room (to be sent to the applicant.) <br/> **Note:** this process requires you to print out three copies sorted by district. Two copies should be sorted by program district and one sorted by operations district. 
 
     1. PPR Stat will prompt you "Sort by location?" choose "YES." It will then prompt you "Sort by program district?." Print two copies after answering YES (sorted by Program District) and one copy after answering NO (sorted by Operations District.)
        * **NOTE** When printing multiple copies, make sure to check "collate" 
