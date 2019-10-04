@@ -1,32 +1,33 @@
 # Process For RAPA
 
-## Step 1: Intake
+## Step 1: Intake, scan, and verify
+This step should occur each day at 4:00pm with the goal of completing it before the end of the day so that all permits are scanned and electronically stored the same day that they are received.
 
-1. Identify and sort permits and paperwork to their respective piles. Index them starting at (1) such that each set of paperwork is associated with the same number.
-   * Categories:
-      * RAPA
+1. Identify and sort permits and paperwork to their respective piles.
+2. Pull out permits with a check or that for a single-day event happening in the next 7 days. Input these before proceeding.
+3. Clean all permits: remove staples and paper clips and separate checks.
+4. Print check log and provide checks to Accounting.
+5. Date stamp each document with today's date in the bottom right corner of the document.
+6. Using a colored pen index all permits starting at 1 so that each related document has the same number written on it.
+7. Sort into stacks based on document type:
+      * RAPA & rules and regulations
       * Photo ID
-      * Clearances
+      * Clearances - Write the name of the associated facility on the top of each clearance when separating.
       * Insurance (COI)
-    * Generally, miscellaneous papers that are not related to schedules or clearances should be put in the COI pile or recycled
-    * Write the name of the associated facility on the top of each clearance.
-    * Set aside checks. Write their amount and check number on the associated RAPA and attach post-it  to the check with the permit's identifying information: Recreation center, last name, and index.
-2. Keep an eye out for EXCEPTIONS:
-   * 150+ people for a single-day event - this needs Orlando Rendon's approval. Label it "Orlando's Approval Needed" at the bottom and put in his mailbox. **NOTE** This does not apply to events at Venice Island theater. 
-   * Missing critical information - email applicant and rec leader to request necessary info and set aside until it is received.
-      - Photo ID, Dates, Names, Approval, Amenities
-      - Sometimes you can hunt down this information for yourself. There is an ID database with a number of saved IDs that can save you time instead of emailing the applicant. If the rec center isn't listed, you can cross reference the RLs spreadsheet in the RESOURCES folder
-   * Check not addressed to "Philadelphia Parks and Recreation" or some similar variation - they must submit a new check. It CANNOT be accepted if it is made out to "City of Philadelphia"
-   * If you are unable to contact applicant, return the form to the appropriate District Manager's box.
-3. Sort each pile back in chronological order.
-4. Scan each pile at the Xerox and save the file to your computer, as the scanner erases the cloud version at end of day.
+      * Addenda
+      * Approvals (approval emails, etc.)
+    Papers not related to schedules or clearances should be recycled.
 
-**Note:** Not all 4 items are required for each RAPA. All that is necessary is an approved RAPA form as well as a photo ID, since clearances collection is the Recreation Leader's responsibility. 
+7. Scan each pile at the Xerox in color and save the file directly to the shared drive. The scanner erases the cloud version at end of day.
+
+8. Download and verify that the scan is accurate and matches the physical paperwork and none are missing. You can use the index number as a visual anchor when comparing the paper and the scan.
+
+9. In Adobe Acrobat, choose Document--> Optimze scanned pdf. Delete blank pages.
+
+10. Run Sync toy to back up shared drive to Dropbox.
 
 ## Step 2: Data Entry and Processing
-
-1. Verify that the scan is accurate and matches the physical paperwork and none are missing.
-2. Open up PPRStat and log in. Select the appropriate permit and range such that only the permits you are entering will appear. Make sure to write down the number for your first-entered permit for the week, as you need it at the end.
+1. Open up PPRStat and log in. Select the appropriate permit and range such that only the permits you are entering will appear. Make sure to write down the number for your first-entered permit for the week, as you need it at the end.
 3. Open up the RAPA PDF you saved (in Adobe Acrobat) and put it side by side with PPRStat on your monitor.
 4. Enter the permit information into PPRStat to the best of your ability. If you're having questions don't hesitate to check the RESOURCES folder for any information you are seeking.
    1. Make sure to capitalize all addresses and proper nouns in organization titles.
@@ -34,6 +35,8 @@
    3. If there are multiple permits for the same location and event, but just for different dates, take advantage of the "scheduled dates" feature in PPRStat. You can add multiple schedules to one permit. 
 5. Put the PPRStat index in the top-right of the RAPA PDF for each RAPA.
 6. When you reach RAPAs with checks, make sure to input the check's information and amount and press YES when PPRStat asks you to append a new line.
+
+
    
 ## Step 3: Output, Save, and Send
 
