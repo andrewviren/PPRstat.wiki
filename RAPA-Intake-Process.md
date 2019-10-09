@@ -69,10 +69,9 @@ This step should occur each day at 4:00pm with the goal of completing it before 
    7. Take the pile that is to be mailed out to the applicant and remember the number of sheets of paper from before -- this is necessary information for the mail room. Go to Suburban Station to the mail room and hand off those permits, use their iPad to submit the job.
 
 5. Digital Cleanup
-   1. Name the RAPA PDF the day's date as well as the range of permits in PPRStat.
-      * e.g. 20190520 (17127 - 17567)
-      * Save the correctly named RAPA pdf to <br/> P:\PERFORMANCE MGMT\Backlog\RAPA\Completed
-    1. Name the IDs PDF the day's date and save it to  <br/>P:\PERFORMANCE MGMT\Backlog\IDS
-    2. Name the Clearances PDF the day's date and save it to <br/>P:\PERFORMANCE MGMT\Backlog\Clearances\
-    3. Name the Insurances PDF the day's date and save it to <br/>P:\PERFORMANCE MGMT\Backlog\COI
-    4. Name the CheckLog PDF the day's date and save it to <br/>P:\PERFORMANCE MGMT\Backlog\CheckLogs
+   1. Name the RAPA PDF the intake date e.g. 20190520
+   2. Save the correctly named RAPA pdf to <br/> P:\PERFORMANCE MGMT\Backlog\RAPA\Completed
+   3. Name the IDs PDF the day's date and save it to  <br/>P:\PERFORMANCE MGMT\Backlog\IDS
+   4. Name the Clearances PDF the day's date and save it to <br/>P:\PERFORMANCE MGMT\Backlog\Clearances\
+   5. Name the Insurances PDF the day's date and save it to <br/>P:\PERFORMANCE MGMT\Backlog\COI
+   6. Name the CheckLog PDF the day's date and save it to <br/>P:\PERFORMANCE MGMT\Backlog\CheckLogs
