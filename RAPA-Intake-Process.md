@@ -24,6 +24,13 @@ This step should occur each day at 4:00pm with the goal of completing it before 
 
 9. In Adobe Acrobat, choose Document--> Optimze scanned pdf. Delete blank pages.
 
+   1. Name the RAPA PDF the intake date e.g. 20190520
+   2. Save the correctly named RAPA pdf to <br/> P:\PERFORMANCE MGMT\Backlog\RAPA\Completed
+   3. Name the IDs PDF the day's date and save it to  <br/>P:\PERFORMANCE MGMT\Backlog\IDS
+   4. Name the Clearances PDF the day's date and save it to <br/>P:\PERFORMANCE MGMT\Backlog\Clearances\
+   5. Name the Insurances PDF the day's date and save it to <br/>P:\PERFORMANCE MGMT\Backlog\COI
+   6. Name the CheckLog PDF the day's date and save it to <br/>P:\PERFORMANCE MGMT\Backlog\CheckLogs
+
 10. Run Sync toy to back up shared drive to Dropbox.
 
 ## Step 2: Data Entry and Processing
@@ -67,11 +74,3 @@ This step should occur each day at 4:00pm with the goal of completing it before 
    5. Take District Manager copies and put it in the correct mailbox (next to Anne Marie's Desk.)
    6. Take Operations Manager copies and put them in the respective mailbox (near the front Desk.)
    7. Take the pile that is to be mailed out to the applicant and remember the number of sheets of paper from before -- this is necessary information for the mail room. Go to Suburban Station to the mail room and hand off those permits, use their iPad to submit the job.
-
-5. Digital Cleanup
-   1. Name the RAPA PDF the intake date e.g. 20190520
-   2. Save the correctly named RAPA pdf to <br/> P:\PERFORMANCE MGMT\Backlog\RAPA\Completed
-   3. Name the IDs PDF the day's date and save it to  <br/>P:\PERFORMANCE MGMT\Backlog\IDS
-   4. Name the Clearances PDF the day's date and save it to <br/>P:\PERFORMANCE MGMT\Backlog\Clearances\
-   5. Name the Insurances PDF the day's date and save it to <br/>P:\PERFORMANCE MGMT\Backlog\COI
-   6. Name the CheckLog PDF the day's date and save it to <br/>P:\PERFORMANCE MGMT\Backlog\CheckLogs
